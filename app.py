@@ -10,32 +10,50 @@ app.secret_key = "super_secret_edutrack_key"
 SEC_A_DATA = "5231421001:ABDUL ARIF|5231421002:ALLU RAGA TANMAI SHANMUKA CHAITANYA|5231421003:ALLURI HARSHAVEER|5231421004:ALLUVADA NAGA PRABHA PATNAIK|5231421005:AMBATI GEETHA DHANA SREE|5231421006:ANNAMREDDY SIVA KUMAR|5231421007:APPIKONDA VAMSI BABU|5231421008:BADDA GEETHIKA|5231421009:BANDARU MADHULIKA|5231421010:BANDI PREETAM|5231421012:BELLANA KUMAR NAIDU|5231421013:BHUPATHI JAYARAM|5231421014:BISAI KIRAN KUMAR|5231421015:BODA UMAMAHESWARA RAO|5231421016:BOTTA TEJESWARI|5231421017:BURI SRAVYA|5231421018:CHINTALAPUDI SHIVA|5231421020:DALIBOYINA LOHITH|5231421021:DAMINENI REVATHI|5231421022:DARAPUREDDI MADHU|5231421023:DARRU LOKESH VARDHAN|5231421024:DHANNANA LOKESH|5231421025:DHARMIREDDY DURGA VARA PRASAD|5231421026:DUVVI APPALA BHAVYA SRI|5231421027:GANDHAM MOUNIKA|5231421028:GEDDAPU AKHIL KUMAR|5231421029:GOLAGANA PAVAN KUMAR|5231421030:GOLUKONDA MEHER NAGA VINEELA|5231421031:GUGGILAPU JNANESH|5231421032:GUMMALA SIDDU|5231421034:GUNDA KALKIBHAGAVAN|5231421036:GURJALA PRABHAKAR|5231421037:HARIYALA AADESH|5231421038:ITHEMSETTI AYYAPPA|5231421039:JAMI KOUSIK|5231421040:JAMMANA KARTHIKEYA|5231421041:JAVADALA NISHANTH MILTON|5231421042:KARAVADI AVINASH REDDY|5231421043:KASALA RAHUL|5231421044:KASI SATHVIK|5231421045:KATTA SHYAM KUMAR|5231421047:KOLLE ANUHYA|5231421048:KOLLI DATTA SAI|5231421049:KOLLIVALASA PAVANI|5231421050:KONDAPALLI NAVYA|5231421051:KOPPIREDDI NAGA MOHINI PRASANNA|5231421052:KOTHAKOTA SNEHITH|5231421053:KUNA DEVISRI|5231421054:MADDALA YASASWINI|5231421055:MADDU GOWTHAM|5231421056:MADEM HIMABINDU|5231421057:MANDALA JAGADEESH|5231421058:MARISARLA SAI DEDEEPYA|5231421059:MARRAPU MANASA|5231421060:MOKARA SRIVARSHA|5231421061:MUDDADA SAI KUMAR|5231421062:MULAMPAKA NANI|5231421063:MUNGI RAJESH|5231421064:MUTLURI MANESHU|5231421137:PITHAVATH DILEEP NAIK|5231421138:PODILAPU PUJITHA|5231421139:PUKKALLA ROHIT|5231421140:RAYATHI RAJU|5231421141:SAGI JAYANTH VARMA RAJU|5231421142:SIRUSUPALLI GAYATHRI|5231421143:THANGETI BHAVANI PRASAD|5231421145:DOKKADI DEVA RAJU"
 SEC_B_DATA = "5231421065:MUVVALA RAM SAI VARA PREETHAM|5231421066:MYLIPALLI SIVA SHANKAR|5231421067:NADIMPILLI SAIRAM VARMA|5231421068:NALLAJARLA G V N SATYA VIJAY|5231421069:NANDIKA SATYA CHAITANYA|5231421070:NAVEEN KUMAR G|5231421071:NEMALA PRAVALLIKA LAKSHMI|5231421072:PASI BHANU KISHORE|5231421073:PEDAGADI G S K D SUVARNA ANUPRIYA|5231421074:PEDDINTI VINESH|5231421075:PEDIREDLA JAHNAVI|5231421076:PEYYALA SUDHAKAR|5231421077:PILAKA LAXMI NARASIMHA REDDY|5231421078:POLAMARASETTY AKSHAYA|5231421079:POLAVARAPU V G VARA PRASAD|5231421080:PONNAPUVVU YERNI DURGA VIGNESH|5231421081:POSINA PRAVALIKA|5231421082:PYLA ASWINI|5231421083:RACHAMALLA DINESH BHUSHAN|5231421084:RAMADHENU V S S MOHIT VAMSI|5231421086:RAVURI S P KRISHNA MURTHY|5231421088:REDDI KOWSALYA|5231421089:ROKKAM BHARADWAJ|5231421090:SAGI SREE SASHANK VARMA|5231421091:SANAPALA CHIDVILAS|5231421092:SILARAPU GAYATHRI GEETHIKA|5231421094:SRIMATH T P R TEJASWINI|5231421095:SUNKARA R L RAVI GANESH|5231421096:SURADA UDAY R L R KRISHNA|5231421097:SURISETTY PUJITHA B V S GOWRI|5231421098:TAMMINAINA LIKHITHA|5231421099:TANANKI SAI JAGADEESH|5231421100:THALARI ABHISHEK|5231421101:UDDANGI KISHORE KUMAR|5231421102:UMMIDI KESAVA|5231421103:VADANA SAI PAVAN|5231421104:VADICHARLA AKANKSHA|5231421105:VANKAYALA GURUSRIRAMAPAVAN|5231421106:VANTRAPATI SASMITHA|5231421107:VELPURI MURALI MANOHAR|5231421108:WALTAIRE YASHWANTH|5231421109:YELURU HARSHITHA|5231421110:AMBALA DILEEP KUMAR|5231421111:ANDHAVARAPU MAHESWARA RAO|5231421112:ANISETTI R L VINAY|5231421113:BONI SRINIVASA RAO|5231421114:BONTHU ANURADHA|5231421115:BOTTA LOHITH MANIKANTA REDDY|5231421116:CHEKKA SRINIVASA RAHUL|5231421117:DABBIRU SAISWARUP|5231421118:DALLAVALASA KRISHNA KUMAR|5231421119:GORSA KUSUMA|5231421120:GUDLA LOKESH REDDY|5231421121:INAKOTI SHARAN KUMAR|5231421122:IRUVADA SANKARA RAO|5231421123:KANNURU DEVANAND|5231421124:KASARAPU TEJA|5231421125:KOLLI PRASAD|5231421126:KOMMU PARDHA SARADHI|5231421127:KOSANA JAIKAR REDDY|5231421128:KUPPILI V S SASANK|5231421129:MADABATHULA YASHASWINI|5231421130:MALLENA RUPESH|5231421131:MENDA GAYATRI|5231421132:MURAPAKA RAJU|5231421133:MUTCHAKARLA ABHIRAM|5231421134:MUVVALA H C SRIVATHSAV|5231421135:PANDA DEVI SRI|5231421136:PILLALA K S KUSHAAL|5231421144:VENKUMAHANTI RAJA MONIKA"
 
-STUDENT_DB = {
-    "dsp_3a": SEC_A_DATA,
-    "dsp_3b": SEC_B_DATA,
-    "dsp_lab_3a": SEC_A_DATA,
-    "ss_2a": "5231422001:DINESH REDDY|5231422002:ESHWAR RAO",
-    "ss_2b": "5231422065:GANESH KUMAR|5231422066:HARIKA SURYA" 
+# --- NEW CONSOLIDATED MASTER DATABASE ---
+MASTER_SECTIONS = {
+    "3A": {"file": "3rd_Year_A_Attendance.xlsx", "data": SEC_A_DATA},
+    "3B": {"file": "3rd_Year_B_Attendance.xlsx", "data": SEC_B_DATA}
 }
 
-# --- 2. DATABASE: ADDED ROLE & ROOT USER ---
+# --- 2. DATABASE: FACULTY ---
+# Added "section" to each class so the backend knows which master file to append to
 FACULTY_DB = {
-    "admin": {
-        "password": "admin123",
-        "name": "Prof. Admin",
-        "role": "faculty", # Regular teacher role
+    "dsp": {
+        "password": "dsp123",
+        "name": "Prof. DSP",
+        "role": "faculty",
         "classes": [
-            {"id": "dsp_3a", "code": "DSP", "title": "DSP - 3rd Year (A Section)"},
-            {"id": "dsp_3b", "code": "DSP", "title": "DSP - 3rd Year (B Section)"},
-            {"id": "dsp_lab_3a", "code": "DSP LAB", "title": "DSP LAB - 3rd Year (A Section)"},
-            {"id": "ss_2a", "code": "SS", "title": "SS - 2nd Year (A Section)"},
-            {"id": "ss_2b", "code": "SS", "title": "SS - 2nd Year (B Section)"}
+            {"id": "dsp_3a", "code": "DSP", "section": "3A", "title": "DSP - 3rd Year (A Section)"},
+            {"id": "dsp_3b", "code": "DSP", "section": "3B", "title": "DSP - 3rd Year (B Section)"},
+            {"id": "dsp_lab_3a", "code": "DSP LAB", "section": "3A", "title": "DSP LAB - 3rd Year (A Section)"},
+            {"id": "dsp_lab_3b", "code": "DSP LAB", "section": "3B", "title": "DSP LAB - 3rd Year (B Section)"}
+        ]
+    },
+    "mwe": {
+        "password": "mwe123",
+        "name": "Prof. MWE",
+        "role": "faculty",
+        "classes": [
+            {"id": "mwe_3a", "code": "MWE", "section": "3A", "title": "MWE - 3rd Year (A Section)"},
+            {"id": "mwe_3b", "code": "MWE", "section": "3B", "title": "MWE - 3rd Year (B Section)"},
+            {"id": "mwe_lab_3a", "code": "MWE LAB", "section": "3A", "title": "MWE LAB - 3rd Year (A Section)"},
+            {"id": "mwe_lab_3b", "code": "MWE LAB", "section": "3B", "title": "MWE LAB - 3rd Year (B Section)"}
+        ]
+    },
+    "vlsi": {
+        "password": "vlsi123",
+        "name": "Prof. VLSI",
+        "role": "faculty",
+        "classes": [
+            {"id": "vlsi_3a", "code": "VLSI", "section": "3A", "title": "VLSI - 3rd Year (A Section)"},
+            {"id": "vlsi_3b", "code": "VLSI", "section": "3B", "title": "VLSI - 3rd Year (B Section)"}
         ]
     },
     "root": {
         "password": "root",
         "name": "HOD / Director",
-        "role": "root" # Super Admin role (downloads files)
+        "role": "root"
     }
 }
 
@@ -195,7 +213,6 @@ DASHBOARD_HTML = """
 </html>
 """
 
-# --- NEW: ROOT DASHBOARD HTML ---
 ROOT_DASHBOARD_HTML = """
 <!DOCTYPE html>
 <html>
@@ -219,11 +236,9 @@ ROOT_DASHBOARD_HTML = """
         <h2 style="margin:0;">Welcome, {{ name }}</h2>
         <p style="margin:5px 0 0 0; font-size: 14px;">Master Database Access</p>
     </header>
-    
     <div style="text-align: center; margin-top: 20px; color: #666; font-weight: bold;">
         Click on any file to download the Excel Ledger
     </div>
-
     <div class="grid">
         {% for file in files %}
             <a href="/download/{{ file }}" class="card">
@@ -276,8 +291,8 @@ ATTENDANCE_HTML = """
     
     <script>
         const raw = "{{ student_data }}"; 
-        const classId = "{{ class_id }}";
         const subjectCode = "{{ class_code }}"; 
+        const sectionId = "{{ section }}"; 
         
         let list = document.getElementById('stu-list');
         raw.split('|').forEach((s, i) => {
@@ -297,7 +312,8 @@ ATTENDANCE_HTML = """
                 res += document.getElementById('s-'+i).checked ? "1" : "0";
             }
             
-            fetch(`/submit?class_id=${classId}&code=${encodeURIComponent(subjectCode)}&data=${res}`)
+            // Send the Section ID instead of the Class ID
+            fetch(`/submit?section=${sectionId}&code=${encodeURIComponent(subjectCode)}&data=${res}`)
             .then(response => {
                 if(response.ok) {
                     alert("✅ Attendance Saved Successfully!");
@@ -312,7 +328,6 @@ ATTENDANCE_HTML = """
 
 # --- FLASK ROUTES ---
 
-# 1. FACULTY / ROOT ROUTES
 @app.route('/', methods=['GET', 'POST'])
 def login():
     error = None
@@ -335,55 +350,68 @@ def dashboard():
         
     username = session['username']
     
-    # Force logout if the user was deleted from DB while logged in
     if username not in FACULTY_DB:
         session.pop('username', None)
         return redirect(url_for('login'))
         
     user_data = FACULTY_DB[username]
     
-    # Check if they are the ROOT user
     if user_data.get('role') == 'root':
-        # Scan folder for all Excel files ending with _Attendance.xlsx
+        # Only search for files ending in _Attendance.xlsx 
         excel_files = [f for f in os.listdir('.') if f.endswith('_Attendance.xlsx')]
         return render_template_string(ROOT_DASHBOARD_HTML, name=user_data['name'], files=excel_files)
         
-    # Otherwise, load normal Faculty Dashboard
     return render_template_string(DASHBOARD_HTML, name=user_data['name'], classes=user_data.get('classes', []))
 
 @app.route('/attendance/<class_id>')
 def attendance(class_id):
     if 'username' not in session or FACULTY_DB[session['username']].get('role') == 'root':
-        return redirect(url_for('login')) # Root shouldn't mark attendance
+        return redirect(url_for('login'))
         
     user_data = FACULTY_DB[session['username']]
     class_info = next((item for item in user_data['classes'] if item['id'] == class_id), None)
-    class_title = class_info['title'] if class_info else "Class"
-    class_code = class_info['code'] if class_info else "SUB"
-    student_data = STUDENT_DB.get(class_id, "0000000000:NO STUDENTS FOUND")
     
-    return render_template_string(ATTENDANCE_HTML, title=class_title, class_id=class_id, class_code=class_code, student_data=student_data)
+    if not class_info:
+        return "Class not found", 404
+        
+    class_title = class_info['title']
+    class_code = class_info['code']
+    section = class_info['section'] # Get the specific section (3A or 3B)
+    
+    # Load the correct master student list
+    student_data = MASTER_SECTIONS[section]['data']
+    
+    return render_template_string(ATTENDANCE_HTML, title=class_title, section=section, class_code=class_code, student_data=student_data)
 
 @app.route('/submit', methods=['GET'])
 def submit_attendance():
     data = request.args.get('data') 
-    class_id = request.args.get('class_id')
+    section = request.args.get('section') # E.g., "3A" or "3B"
     subject_code = request.args.get('code', 'SUB')
     
-    if data and class_id:
-        excel_file = f"{class_id}_Attendance.xlsx"
+    if data and section in MASTER_SECTIONS:
+        # Save to the specific Master Excel File
+        excel_file = MASTER_SECTIONS[section]['file']
         timestamp = datetime.now().strftime("%Y-%m-%d %I:%M %p")
-        column_header = f"{subject_code} ({timestamp})"
         attendance_status = ['P' if char == '1' else 'A' for char in data]
         
         try:
             if not os.path.exists(excel_file):
-                students = [{"Roll No": item.split(':')[0], "Name": item.split(':')[1]} for item in STUDENT_DB[class_id].split('|')]
+                # Create the file with the Master Section list
+                students = [{"Roll No": item.split(':')[0], "Name": item.split(':')[1]} for item in MASTER_SECTIONS[section]['data'].split('|')]
                 df = pd.DataFrame(students)
             else:
                 df = pd.read_excel(excel_file)
             
-            df[column_header] = attendance_status
+            if "LAB" in subject_code.upper():
+                df[f"{subject_code} P1 ({timestamp})"] = attendance_status
+                df[f"{subject_code} P2 ({timestamp})"] = attendance_status
+                df[f"{subject_code} P3 ({timestamp})"] = attendance_status
+                print(f"✅ SUCCESS: Saved 3 Lab Periods to {excel_file}")
+            else:
+                df[f"{subject_code} ({timestamp})"] = attendance_status
+                print(f"✅ SUCCESS: Saved {subject_code} to {excel_file}")
+                
             df.to_excel(excel_file, index=False)
             return "OK", 200
         except Exception as e:
@@ -391,21 +419,17 @@ def submit_attendance():
             return "Error", 500
     return "Error", 400
 
-# --- NEW: DOWNLOAD ROUTE FOR ROOT USER ---
 @app.route('/download/<filename>')
 def download_file(filename):
-    # Security: Only allow root user to download
     if 'username' not in session or FACULTY_DB[session['username']].get('role') != 'root':
         return "Unauthorized Access", 403
         
-    # Security: Only allow downloading recognized excel files
     if not filename.endswith('_Attendance.xlsx') or '/' in filename or '\\' in filename:
         return "Invalid file request", 400
         
     file_path = os.path.join(os.getcwd(), filename)
     
     if os.path.exists(file_path):
-        # send_file pushes the file from the server straight to the user's downloads folder!
         return send_file(file_path, as_attachment=True)
     else:
         return "File not found on server", 404
@@ -430,6 +454,7 @@ def student_dashboard():
     found = False
     
     try:
+        # Still scans all Excel files, but now there are only two!
         for filename in os.listdir('.'):
             if filename.endswith('_Attendance.xlsx'):
                 df = pd.read_excel(filename)
